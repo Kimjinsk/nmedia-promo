@@ -180,6 +180,8 @@
   .note-card p{margin-top:10px;font-size:15.5px;line-height:1.78;color:var(--ink-soft)}
   .note-card .big{font-size:clamp(19px,4.6vw,22px);font-weight:700;color:var(--green);letter-spacing:-0.02em}
   .note-card .src{font-size:13.5px;line-height:1.65;margin-top:12px;padding-top:10px;border-top:1px dashed var(--line)}
+  .mininote{margin-top:20px;padding:13px 16px;border-radius:12px;background:linear-gradient(180deg,#f4f8f4,#fff);border:1px solid #d6e4da;font-size:15px;line-height:1.72;color:var(--ink-soft)}
+  .mininote strong{color:var(--green);font-weight:700}
 
   /* compare (platform vs own) */
   .compare{display:grid;gap:14px;margin-top:22px}
@@ -494,8 +496,8 @@
       <h1>농가·소상공인<br><span class="hl">맞춤형 홈페이지</span> 구축 제안</h1>
       <p class="lede">
         SNS와 블로그에 흩어진 사진과 상품 정보를 내 주소 한곳에 모읍니다.
-        구글·네이버와 ChatGPT가 먼저 찾아 주는 구조로 만들고, 만든 뒤 관리는
-        교육 한 번과 AI 비서에게 맡기면 됩니다.
+        검색엔진과 AI가 이해하고 인용하기 쉬운 구조로 만들고, 만든 뒤에는
+        교육 한 번을 거쳐 AI 비서의 도움을 받아 관리할 수 있습니다.
       </p>
       <div class="pills">
         <span class="pill"><span class="dot"></span><b>N미디어</b> 김진석</span>
@@ -581,7 +583,7 @@
         <div class="note-card">
           <h4>
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M8 3v10" stroke="#2f6b56" stroke-width="1.6" stroke-linecap="round"/></svg>
-            구글에서 오는 고객이 늘었습니다
+            구글 검색 유입 비중이 높아졌습니다
           </h4>
           <p class="big">32.5% · +6.7%p</p>
           <p>
@@ -597,7 +599,7 @@
       <div class="block-head"><span class="idx">2</span><h3>빌려 쓴 공간은 내 것이 아닙니다</h3></div>
       <p>
         SNS와 블로그는 고객을 만나는 좋은 통로입니다. 하지만 약관이 바뀌거나 서비스가 끝나면
-        그 위에 쌓은 주소와 글·사진도 함께 사라집니다. 실제로 네이버가 운영하던 무료 홈페이지
+        그 위에 쌓은 주소와 글·사진도 잃을 수 있습니다. 실제로 네이버가 운영하던 무료 홈페이지
         ‘모두(modoo!)’가 2025년 6월 26일 끝났습니다. 작은 가게와 농가가 많이 쓰던 서비스지만,
         이제 그 위의 홈페이지는 열리지 않습니다. 모두(modoo!)를 쓰셨다면 지금이 내 주소로 옮길 때입니다.
       </p>
@@ -607,7 +609,7 @@
           <ul>
             <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 5l6 6M11 5l-6 6" stroke="#b0a795" stroke-width="1.7" stroke-linecap="round"/></svg><span>주소와 화면을 빌려 씁니다</span></li>
             <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 5l6 6M11 5l-6 6" stroke="#b0a795" stroke-width="1.7" stroke-linecap="round"/></svg><span>보이는 방식과 디자인을 내가 정할 수 없습니다</span></li>
-            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 5l6 6M11 5l-6 6" stroke="#b0a795" stroke-width="1.7" stroke-linecap="round"/></svg><span>서비스가 끝나면 글·사진과 검색 기록도 사라집니다</span></li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 5l6 6M11 5l-6 6" stroke="#b0a795" stroke-width="1.7" stroke-linecap="round"/></svg><span>서비스가 끝나면 글·사진을 잃거나 주소가 끊길 수 있습니다</span></li>
           </ul>
         </div>
         <div class="cmp own">
@@ -640,7 +642,7 @@
 <section class="sec sec--tint" id="s2">
   <div class="wrap">
     <div class="chapter"><span class="no">02</span><span class="rule"></span></div>
-    <h2>검색과 AI가 먼저 찾는 구조<br>SEO · AEO · GEO</h2>
+    <h2>검색과 AI가 이해하기 쉬운 구조<br>SEO · AEO · GEO</h2>
     <p class="lead">
       같은 내용이라도 어떻게 담느냐에 따라 검색 결과와 AI 답변이 달라집니다.
       N미디어는 세 가지를 함께 만듭니다.
@@ -663,7 +665,7 @@
         <div class="ltr">AEO</div>
         <h4>답변 최적화</h4>
         <div class="sub">Answer Engine Optimization</div>
-        <p>고객이 묻는 말에 검색 맨 위 요약이 바로 답하도록 만듭니다.</p>
+        <p>검색 결과와 AI 답변에 활용되기 쉽게 정보를 정리합니다.</p>
         <ul>
           <li>체험 시간·가격·주차·예약 방법을 한 문장으로</li>
           <li>자주 묻는 질문(FAQ)은 표로 정리</li>
@@ -675,7 +677,7 @@
         <div class="ltr">GEO</div>
         <h4>생성형 AI 최적화</h4>
         <div class="sub">Generative Engine Optimization</div>
-        <p>ChatGPT·제미나이·퍼플렉시티가 우리 농장을 정확히 추천하도록 정보를 넣습니다.</p>
+        <p>ChatGPT·제미나이·퍼플렉시티가 농장 정보를 정확히 이해하고 인용할 가능성을 높입니다.</p>
         <ul>
           <li>기계가 읽는 형식(JSON-LD)으로 농장·상품·FAQ·행사 정리</li>
           <li>이름·주소·전화·영업시간·가격을 한곳에 정리</li>
@@ -688,9 +690,9 @@
     <div class="block">
       <div class="block-head"><span class="idx">1</span><h3>정적 홈페이지 — 빠르고 튼튼한 내 집, 판매와 예약은 익숙한 곳에서</h3></div>
       <p>
-        N미디어의 홈페이지는 <strong>HTML·CSS·사진 파일로만 만든 정적 홈페이지</strong>입니다.
-        파일은 GitHub에 두고 Cloudflare로 배포합니다. 서버나 데이터베이스(자료 저장소)를 따로 두지 않아
-        화면이 빨리 열리고, 고객이 몰려도 잘 견디며, 고칠 곳과 유지비가 적습니다.
+        N미디어의 홈페이지는 <strong>HTML·CSS·이미지 등 정적 파일 중심으로 만든 홈페이지</strong>입니다.
+        파일은 GitHub에 두고 Cloudflare로 배포합니다. 별도 서버를 직접 운영·관리할 필요가 없고,
+        기본 안내형은 데이터베이스 없이 운영할 수 있어 화면이 빠르고 운영비 부담을 줄일 수 있습니다.
       </p>
       <p>
         그래서 회원가입·포인트·재고·결제처럼 서버와 개인정보가 필요한 기능은 홈페이지에 넣지 않습니다.
@@ -816,8 +818,8 @@
       </div>
     </div>
     <p class="ratio-cap" style="margin-top:12px">
-      주소·가격·체험 기간이 정리되어 있으면 AI는 확인된 정보로 답합니다.
-      답변에 우리 농장이 정확히 나오게 하는 것이 GEO의 목적입니다.
+      AI가 신뢰할 수 있는 정보를 참조하도록 돕습니다. 다만 구조화 데이터만으로 노출이 보장되지는 않으며,
+      실제 농장 소식·사진·정확한 정보가 함께 쌓여야 합니다.
     </p>
   </div>
 </section>
@@ -847,7 +849,7 @@
             <span class="n num">02</span>
             <div>
               <h4>그다음은 AI 비서에게 말로</h4>
-              <p>글·가격·사진 바꾸기, 새 소식 올리기는 AI 비서에게 말로 부탁하면 됩니다. AI가 파일을 고쳐 GitHub에 기록하고 Cloudflare로 올린 뒤, 바뀐 화면을 확인해 알려 줍니다. 서버를 따로 관리할 일도 없습니다.</p>
+              <p>글·가격·사진 바꾸기, 새 소식 올리기는 AI 비서에게 말로 부탁하면 됩니다. AI가 고친 내용을 먼저 보여 주고, 농장주가 확인하면 GitHub에 기록하고 Cloudflare로 올려 바뀐 화면을 알려 줍니다. 서버를 따로 관리할 일도 없습니다.</p>
             </div>
           </div>
         </div>
@@ -875,6 +877,11 @@
         <div class="msg ai"><span class="who">AI 비서</span>상단 공지에 올렸습니다. 지난 공지는 내려 두었습니다.</div>
       </div>
     </div>
+
+    <p class="mininote">
+      <strong>미리 알아 두실 점</strong> — AI 관리는 ChatGPT 같은 AI 도구가 필요하고, 도구에 따라 유료 구독료가 듭니다.
+      고친 내용은 농장주가 확인·승인한 뒤 공개하며, 잘못되면 GitHub 기록으로 이전 버전을 되돌릴 수 있습니다.
+    </p>
   </div>
 </section>
 
@@ -1010,6 +1017,12 @@
       </ul>
     </div>
 
+    <p class="mininote">
+      <strong>비용과 소유권</strong> — 도메인·GitHub·Cloudflare 계정과 홈페이지 파일·사진·글은 농장주 것입니다.
+      기본 정적 홈페이지는 무료 이용 범위 안에서 운영할 수 있고, 도메인 갱신료·AI 구독료·추가 기능은 별도 비용입니다.
+      구축 범위와 비용은 상담에서 정합니다.
+    </p>
+
     <div class="fields">
       <div class="fields-head">
         <div class="k">N-Media Services</div>
@@ -1051,7 +1064,7 @@
         <h3>농장 사진과 이야기를<br>찾아오는 홈페이지로</h3>
         <p>상담은 아래 문의하기나 전화로 남겨 주세요. 지금 쓰는 채널과 사진을 먼저 보면 더 정확히 제안드릴 수 있습니다.</p>
         <div class="btns">
-          <a class="btn btn--ivory" href="https://share.google/fFmS6xJFKwzreNdEB" target="_blank" rel="noopener noreferrer">
+          <a class="btn btn--ivory" href="https://nmediai.kr/contact/?service=system" target="_blank" rel="noopener noreferrer">
             <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.8 3.2h10.4v7.2H7.4L4.6 12.6v-2.2H2.8z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
             문의하기
             <span aria-hidden="true">→</span>
@@ -1070,7 +1083,7 @@
         <div><dt>전화</dt><dd><a href="tel:01065837688" style="color:inherit;text-decoration:none">김진석 010-6583-7688</a></dd></div>
         <div><dt>메일</dt><dd>sso3006@hanmail.net</dd></div>
         <div><dt>홈페이지</dt><dd>https://nmediai.kr</dd></div>
-        <div><dt>문의</dt><dd><a href="https://share.google/fFmS6xJFKwzreNdEB" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;text-underline-offset:2px">홈페이지 내 문의하기</a></dd></div>
+        <div><dt>문의</dt><dd><a href="https://nmediai.kr/contact/?service=system" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;text-underline-offset:2px">시스템 구축 상담 문의하기</a></dd></div>
       </dl>
     </div>
   </div>
